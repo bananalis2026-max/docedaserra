@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Conheça a linha de doces cremosos de banana Prata Fit, Prata Mel e Prata Rapa.">
+<title>Doces Prata | O sabor natural da banana</title>
+<style>
+:root{--cream:#fbf7e9;--paper:#fffdf5;--green:#244d35;--green2:#55764a;--gold:#d9b75f;--ink:#332c24;--muted:#70695c;--line:#e8dfc7}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+header{background:linear-gradient(135deg,#203f2d,#456d43);color:#fff;padding:18px 6vw;display:flex;justify-content:space-between;align-items:center;gap:20px;position:sticky;top:0;z-index:5}
+.brand,.brand:link,.brand:visited,.brand:hover,.brand:active{color:#fff;text-decoration:none}.brand{font-family:Georgia,serif;font-size:1.45rem;font-weight:bold;letter-spacing:.03em} nav{display:flex;gap:22px;flex-wrap:wrap} nav a{color:#fff;text-decoration:none;font-size:.92rem}
+.hero{padding:72px 7vw 66px;background:radial-gradient(circle at 85% 20%,#f0dfaa 0 12%,transparent 12.5%),linear-gradient(120deg,#f8f0d7,#fffbed);display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:38px}
+.eyebrow{color:var(--green2);font-weight:bold;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.15} h1{font-size:clamp(2.6rem,6vw,5rem);color:var(--green);margin:12px 0 18px} .hero p{font-size:1.12rem;max-width:650px;color:#514b3f}
+.hero-art{display:flex;justify-content:center} .hero-art img{width:min(100%,370px);border-radius:50%;box-shadow:0 18px 50px #5c4c2522}
+.btn{display:inline-block;background:var(--green);color:white;padding:13px 21px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:14px}
+section{padding:64px 7vw} .section-head{max-width:760px;margin:0 auto 34px;text-align:center} h2{font-size:clamp(2rem,4vw,3rem);color:var(--green);margin:8px 0 12px} .section-head p{color:var(--muted)}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1200px;margin:auto}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 8px 28px #4a3c1710}
+.card img{width:100%;max-width:290px;display:block;margin:0 auto 12px;border-radius:50%} .card h3{font-size:1.8rem;color:var(--green);margin:8px 0} .card p{color:#595347} .tag{display:inline-block;background:#edf1e5;color:var(--green);padding:5px 10px;border-radius:20px;font-size:.78rem;font-weight:bold;margin:3px 4px 3px 0}
+.ingredients{background:#f1ead4} .benefits{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:1100px;margin:auto} .benefit{background:var(--paper);padding:22px;border-radius:16px;border-left:4px solid var(--gold)} .benefit h3{color:var(--green);margin:0 0 8px;font-size:1.35rem}
+.nutrition-wrap{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px} .nutrition{background:white;border:1px solid var(--line);padding:20px;border-radius:16px} .nutrition h3{color:var(--green);margin:0 0 8px} .pending{background:#fff6dc;border:1px dashed #c8a64f;border-radius:10px;padding:12px;color:#65532b;font-size:.9rem} .nutrition table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.9rem} .nutrition td{padding:8px 0;border-bottom:1px solid #eee7d7} .nutrition td:last-child{text-align:right;font-weight:bold;color:#655b48}
+.note{max-width:1100px;margin:22px auto 0;color:var(--muted);font-size:.9rem}
+.care{max-width:1000px;margin:auto;background:#fffdf5;padding:25px;border-radius:18px;border:1px solid var(--line)} .care h3{color:var(--green)} .alert{background:#fff0e9;border-left:4px solid #b65d3e;padding:14px 16px;border-radius:8px;margin-top:18px}
+.cta{text-align:center;background:var(--green);color:white} .cta h2{color:white} .cta p{max-width:650px;margin:0 auto;color:#e7eddf} footer{background:#1c3426;color:#e6eadf;text-align:center;padding:25px 7vw;font-size:.88rem}
+@media(max-width:850px){.hero{grid-template-columns:1fr;text-align:center;padding-top:48px}.hero p{margin-left:auto;margin-right:auto}.products,.nutrition-wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:580px){header{position:static;display:block;text-align:center}nav{justify-content:center;margin-top:10px;gap:12px}.products,.nutrition-wrap,.benefits{grid-template-columns:1fr}section{padding:48px 5vw}.hero{padding:48px 5vw}}
+</style>
+    <title>Botão WhatsApp</title>
+    <style>
+        .whatsapp-link {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #25d366;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, .3);
+            transition: transform .2s;
+            z-index: 1000;
+        }
+        .whatsapp-link:hover { transform: scale(1.08); }
+        .whatsapp-link svg { width: 32px; height: 32px; fill: #fff; }
+    </style>
+
+<style>
+/* Atendente virtual Doce da Serra */
+.whatsapp-link{right:auto;left:22px;bottom:22px}
+#ds-chat-launcher{position:fixed;right:22px;bottom:22px;z-index:1100;border:0;border-radius:999px;background:#244d35;color:#fff;padding:14px 19px;font:700 15px Arial,sans-serif;box-shadow:0 8px 26px #142b1d55;cursor:pointer;display:flex;align-items:center;gap:9px}
+#ds-chat-launcher:hover{background:#55764a;transform:translateY(-2px)}
+#ds-chat{position:fixed;right:22px;bottom:84px;z-index:1101;width:min(370px,calc(100vw - 28px));height:min(570px,calc(100dvh - 115px));max-width:none;margin:0;padding:0;background:#fffdf5;border:1px solid #e8dfc7;border-radius:19px;box-shadow:0 16px 50px #17271e40;display:none;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#332c24}
+#ds-chat.ds-open{display:flex;flex-direction:column}
+.ds-chat-head{background:linear-gradient(135deg,#203f2d,#456d43);color:white;padding:15px 16px;display:flex;align-items:center;gap:10px}
+.ds-chat-avatar{width:38px;height:38px;border-radius:50%;background:#ffffff24;display:grid;place-items:center;font-size:21px}
+.ds-chat-head strong{display:block;font-size:15px}.ds-chat-head small{opacity:.85;font-size:11px}.ds-chat-close{margin-left:auto;background:transparent;color:white;border:0;font-size:24px;cursor:pointer;line-height:1}
+.ds-chat-messages{padding:15px;overflow-y:auto;flex:1;background:#fbf7e9;display:flex;flex-direction:column;gap:10px}
+.ds-msg{max-width:90%;padding:10px 12px;border-radius:14px;font-size:13px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere}
+.ds-msg.bot{align-self:flex-start;background:white;border:1px solid #eee5d2;border-bottom-left-radius:4px}.ds-msg.user{align-self:flex-end;background:#e5efdf;color:#203f2d;border-bottom-right-radius:4px}
+.ds-chat-options{padding:9px 12px;display:flex;flex-wrap:wrap;gap:7px;background:#fffdf5;border-top:1px solid #eee5d2}
+.ds-chat-options button{border:1px solid #55764a;background:white;color:#244d35;border-radius:18px;padding:8px 10px;font-size:12px;cursor:pointer}.ds-chat-options button:hover{background:#edf1e5}
+.ds-chat-form{display:flex;gap:7px;padding:10px;border-top:1px solid #e8dfc7;background:white}.ds-chat-form input{min-width:0;flex:1;border:1px solid #d8cfb9;border-radius:20px;padding:10px 12px;font-size:13px;outline-color:#55764a}.ds-chat-form button{border:0;border-radius:50%;width:39px;height:39px;background:#244d35;color:white;font-size:17px;cursor:pointer}
+@media(max-width:480px){.whatsapp-link{left:13px;bottom:13px}#ds-chat-launcher{right:13px;bottom:13px;padding:12px 15px}#ds-chat{right:8px;bottom:68px;width:calc(100vw - 16px);height:min(570px,calc(100dvh - 85px))}}
+</style>
+
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="index.html"><span class="brand-mark">✿</span> DOCE DA SERRA</a>
+  <nav aria-label="Navegação principal">
+    <a href="#produtos">Produtos</a><a href="#beneficios">Benefícios</a><a href="#nutricao">Nutrição</a><a href="#cuidados">Consumo consciente</a>
+  </nav>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div>
+    <div class="eyebrow">Sabor de fruta • simplicidade • cuidado</div>
+    <h1>O carinho da natureza em cada colherada.</h1>
+    <p>Uma linha de doces cremosos feitos com banana prata orgânica, sem conservantes e com receitas que valorizam o sabor da fruta. Conheça três maneiras de aproveitar essa delícia.</p>
+    <a class="btn" href="#produtos">Conheça os produtos</a>
+  </div>
+  <div class="hero-art"><img src="LogoDoceSerra.png" alt="Nossa Empresa"></div>
+</section>
+
+<section id="produtos">
+  <div class="section-head"><div class="eyebrow">Nossa linha</div><h2>Três sabores, uma origem especial</h2><p>Todos são produzidos com banana prata orgânica e sem conservantes, com diferenças simples e saborosas na composição.</p></div>
+  <div class="products">
+    <article class="card">
+      <img src="PrataFit2.png" alt="Rótulo Prata Fit, doce de banana cremoso">
+      <h3>Prata Fit</h3><span class="tag">Somente o doce natural da fruta</span><span class="tag">Sem conservantes</span>
+      <p>Produzido com banana prata orgânica. Não recebe açúcar, mel ou rapadura adicionados: o dulçor vem dos açúcares naturalmente presentes na própria fruta.</p>
+    </article>
+    <article class="card">
+      <img src="PrataMel2.png" alt="Rótulo Prata Mel, doce de banana cremoso">
+      <h3>Prata Mel</h3><span class="tag">Doce da fruta + 2% de mel orgânico</span><span class="tag">Sem conservantes</span>
+      <p>Feito com banana prata orgânica e acrescentado de 2% de mel orgânico, que oferece uma nota delicada de sabor e doçura.</p>
+    </article>
+    <article class="card">
+      <img src="PrataRapa2.png" alt="Rótulo Prata Rapa, doce de banana cremoso">
+      <h3>Prata Rapa</h3><span class="tag">Doce da fruta + 2% de rapadura orgânica + um toque de canela</span><span class="tag">Sem conservantes</span>
+      <p>Combina banana prata orgânica, 2% de rapadura orgânica e uma pitada de canela, criando um perfil de sabor acolhedor e tradicional.</p>
+    </article>
+  </div>
+</section>
+
+<section class="ingredients">
+  <div class="section-head"><div class="eyebrow">O que torna a linha especial</div><h2>Ingredientes que contam uma história</h2><p>Receitas com base de banana e sem conservantes adicionados, com ingredientes complementares em proporções definidas.</p></div>
+  <div class="benefits">
+    <div class="benefit"><h3>Banana prata</h3><p>Fruta que fornece carboidratos, potássio e vitamina B6. Também contém fibras, em quantidades que variam conforme a receita e o processamento.</p></div>
+    <div class="benefit"><h3>Mel orgânico</h3><p>No Prata Mel, representa 2% da formulação informada. Acrescenta sabor e açúcares; continua sendo açúcar livre na alimentação.</p></div>
+    <div class="benefit"><h3>Rapadura orgânica</h3><p>No Prata Rapa, representa 2% da formulação informada. Contribui com doçura e sabor característico, mas também é uma fonte de açúcar.</p></div>
+    <div class="benefit"><h3>Canela</h3><p>Uma pitada acrescenta aroma e personalidade ao Prata Rapa. A quantidade usada não deve ser apresentada como tratamento ou benefício medicinal.</p></div>
+  </div>
+</section>
+
+<section id="beneficios">
+  <div class="section-head"><div class="eyebrow">Alimentação ao longo da vida</div><h2>Como a banana pode contribuir</h2><p>A banana pode fazer parte de uma alimentação variada. O papel do doce depende da porção, da receita e das necessidades individuais.</p></div>
+  <div class="benefits">
+    <div class="benefit"><h3>Crianças</h3><p>A banana fornece energia e nutrientes importantes para o crescimento. Para crianças maiores de 2 anos, doces devem ser oferecidos com moderação e dentro de uma rotina alimentar equilibrada. Para menores de 2 anos, evite produtos com açúcares adicionados.</p></div>
+    <div class="benefit"><h3>Adolescentes</h3><p>Pode ser uma opção de sobremesa ou lanche, observando a porção e a frequência. A fruta contribui com carboidratos e potássio, úteis em uma alimentação diversificada.</p></div>
+    <div class="benefit"><h3>Adultos</h3><p>Os carboidratos da banana fornecem energia. Compare os rótulos e considere os açúcares totais e adicionados, especialmente nas versões com mel ou rapadura.</p></div>
+    <div class="benefit"><h3>Pessoas idosas</h3><p>A textura cremosa pode ser conveniente para quem prefere preparações macias. A adequação depende da capacidade de mastigação e deglutição, das condições de saúde e da orientação profissional quando necessária.</p></div>
+  </div>
+</section>
+
+<section id="nutricao" class="ingredients">
+  <div class="section-head"><div class="eyebrow">Estimativa nutricional preliminar</div><h2>Informação nutricional estimada</h2>
+  <p>Porção de referência apresentada: 100 g (1 pote). Receita informada: 2 bananas de 90 g cada (180 g antes do preparo), com rendimento final de 150 g.</p></div>
+  <div class="nutrition-wrap">
+    <div class="nutrition"><h3>Prata Fit</h3><div class="pending">Estimativa por 100 g — não usar como rótulo definitivo.</div>
+      <table><tr><td>Valor energético</td><td>118 kcal</td></tr><tr><td>Carboidratos</td><td>31,2 g</td></tr><tr><td>Proteínas</td><td>1,6 g</td></tr><tr><td>Gorduras totais</td><td>0,1 g</td></tr><tr><td>Fibra alimentar</td><td>2,4 g</td></tr><tr><td>Sódio</td><td>Traços*</td></tr></table>
+    </div>
+    <div class="nutrition"><h3>Prata Mel</h3><div class="pending">Estimativa por 100 g — considera 2% de mel no peso final.</div>
+      <table><tr><td>Valor energético</td><td>121 kcal</td></tr><tr><td>Carboidratos</td><td>32,3 g</td></tr><tr><td>Proteínas</td><td>1,5 g</td></tr><tr><td>Gorduras totais</td><td>0,1 g</td></tr><tr><td>Fibra alimentar</td><td>2,4 g</td></tr><tr><td>Açúcares do mel adicionados**</td><td>≈ 1,7 g</td></tr></table>
+    </div>
+    <div class="nutrition"><h3>Prata Rapa</h3><div class="pending">Estimativa por 100 g — considera 2% de rapadura no peso final.</div>
+      <table><tr><td>Valor energético</td><td>122 kcal</td></tr><tr><td>Carboidratos</td><td>32,4 g</td></tr><tr><td>Proteínas</td><td>1,5 g</td></tr><tr><td>Gorduras totais</td><td>0,1 g</td></tr><tr><td>Fibra alimentar</td><td>2,4 g</td></tr><tr><td>Açúcares da rapadura adicionados**</td><td>≈ 1,8 g</td></tr></table>
+    </div>
+  </div>
+  <p class="note">* O sódio da banana consta como traços na referência TACO; o valor final depende também dos demais ingredientes. **Estimativa da contribuição de carboidratos do mel/rapadura, não substitui a determinação de açúcares totais e adicionados para rotulagem. Para as versões Mel e Rapa, foi assumido que 2% significa 3 g do ingrediente em cada 150 g de produto final. A pitada de canela foi desconsiderada no cálculo por não haver peso informado.</p>
+  <p class="note">Método simplificado: composição da banana-prata crua da TACO (98 kcal, 26 g de carboidratos, 1,3 g de proteínas, 0,1 g de lipídios e 2 g de fibras por 100 g) aplicada aos 180 g de banana e ajustada proporcionalmente ao rendimento de 150 g, supondo retenção dos nutrientes durante o preparo. Mel e rapadura foram estimados com dados TACO por 100 g (mel: 309 kcal e 84 g de carboidratos; rapadura: 352 kcal e 90,8 g de carboidratos).</p>
+  <p class="note">Esses números são aproximações para planejamento e comunicação preliminar. A concentração por cocção, maturação da fruta, perdas no processo, composição real dos ingredientes e peso efetivamente adicionado podem alterar os resultados. Antes de imprimir embalagens ou declarar alegações nutricionais, solicite cálculo por profissional habilitado e valide a rotulagem conforme as regras vigentes da Anvisa.</p>
+  <p class="note">Referências de composição: <a href="https://www.cfn.org.br/wp-content/uploads/2017/03/taco_4_edicao_ampliada_e_revisada.pdf" target="_blank" rel="noopener">Tabela TACO — NEPA/UNICAMP, 4ª edição</a>; dados de mel e rapadura conforme a mesma base.</p>
+</section>
+
+<section id="cuidados">
+  <div class="section-head"><div class="eyebrow">Consumo responsável</div><h2>Alguns cuidados importantes</h2></div>
+  <div class="care">
+    <h3>Mel e crianças menores de 1 ano</h3>
+    <p>Não ofereça o Prata Mel a bebês com menos de 12 meses. O mel não deve ser consumido nessa idade devido ao risco de botulismo infantil.</p>
+    <div class="alert"><strong>Atenção:</strong> “natural” e “orgânico” não significam ausência de açúcar. Mel e rapadura acrescentam açúcares à receita. Pessoas com diabetes, restrição de carboidratos, alergias ou necessidades alimentares específicas devem avaliar o produto com um profissional de saúde.</div>
+    <p>Para todas as idades, respeite a porção, confira a lista de ingredientes e considere o produto como parte de uma alimentação equilibrada — não como substituto de frutas in natura ou de refeições.</p>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Doces Prata</h2>
+  <p>O sabor da banana prata em três combinações: Fit, Mel e Rapa. Simplicidade de ingredientes e carinho em cada colherada.</p>
+</section>
+</main>
+<footer>© Doces Prata — Conteúdo institucional. Informações nutricionais quantitativas sujeitas à validação da formulação final.</footer>
+    <a class="whatsapp-link"
+       href="https://wa.me/5585985765751?text=Ol%C3%A1%2C%20vim%20pelo%20site"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Falar no WhatsApp">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.4.7 4.7 1.9 6.6L3 29l7.1-2.1a13 13 0 0 0 5.9 1.4c7 0 12.7-5.6 12.7-12.5S23 3 16 3zm0 22.6c-1.9 0-3.700-.5-5.300-1.500l-.4-.2-4.200 1.200 1.300-4-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.500 9.800 10.200 5.300 16 5.300s10.500 4.500 10.500 10.200S21.800 25.600 16 25.600zm5.700-7.600c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.500 8.500 0 0 1-4.300-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.3-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.4 3.800 3.800 0 0 0-1.200 2.800c0 1.600 1.100 3.200 1.300 3.400s2.300 3.600 5.600 5c2 .9 2.800 1 3.800.8a3.200 3.200 0 0 0 2.100-1.500c.3-.7.3-1.300.2-1.500s-.3-.3-.6-.5z"/>
+        </svg>
+    </a>
+<!-- Atendente virtual: primeira versão com menu e respostas automáticas -->
+<section id="ds-chat" aria-label="Atendente virtual da Doce da Serra" aria-live="polite">
+  <div class="ds-chat-head">
+    <div class="ds-chat-avatar" aria-hidden="true">✿</div>
+    <div><strong>Atendente Doce da Serra</strong><small>Assistente virtual • Atendimento inicial</small></div>
+    <button class="ds-chat-close" id="ds-chat-close" aria-label="Fechar atendimento">×</button>
+  </div>
+  <div class="ds-chat-messages" id="ds-chat-messages">
+    <div class="ds-msg bot">Olá! Seja bem-vindo à Doce da Serra! 🍌🌿
+
+Posso ajudar você a conhecer nossos produtos, consultar informações ou iniciar um contato para fazer seu pedido.</div>
+  </div>
+  <div class="ds-chat-options" id="ds-chat-options">
+    <button type="button" data-topic="produtos">🍌 Conhecer produtos</button>
+    <button type="button" data-topic="nutricao">🥗 Nutrição</button>
+    <button type="button" data-topic="ingredientes">🌱 Ingredientes</button>
+    <button type="button" data-topic="embalagens">📦 Embalagens e tamanhos</button>
+    <button type="button" data-topic="pedido">🛒 Como comprar?</button>
+    <button type="button" data-topic="humano">💬 Falar com atendente</button>
+  </div>
+  <form class="ds-chat-form" id="ds-chat-form">
+    <input id="ds-chat-input" type="text" maxlength="500" placeholder="Digite sua pergunta..." aria-label="Digite sua pergunta">
+    <button type="submit" aria-label="Enviar mensagem">➤</button>
+  </form>
+</section>
+<button id="ds-chat-launcher" type="button" aria-controls="ds-chat" aria-expanded="false">💬 Fale conosco</button>
+<script>
+(function(){
+  const panel=document.getElementById('ds-chat'), launcher=document.getElementById('ds-chat-launcher');
+  const close=document.getElementById('ds-chat-close'), messages=document.getElementById('ds-chat-messages');
+  const options=document.getElementById('ds-chat-options'), form=document.getElementById('ds-chat-form'), input=document.getElementById('ds-chat-input');
+  const whatsapp='https://wa.me/5585985765751?text=';
+  // CATÁLOGO EDITÁVEL: atualize os valores abaixo quando os preços forem definidos.
+  // Use o formato numérico em reais (ex.: 12.50). Enquanto estiver null, o bot informa que o preço está sendo atualizado.
+  const catalogo = {
+    embalagens: ['Pote plástico PP5 de 150 g', 'Pote plástico PP5 de 300 g', 'Pote de vidro de 300 g', 'Pote de vidro de 500 g'],
+    produtos: {
+      'Prata Fit': { 'PP5 150 g': null, 'PP5 300 g': null, 'Vidro 300 g': null, 'Vidro 500 g': null },
+      'Prata Mel': { 'PP5 150 g': null, 'PP5 300 g': null, 'Vidro 300 g': null, 'Vidro 500 g': null },
+      'Prata Rapa': { 'PP5 150 g': null, 'PP5 300 g': null, 'Vidro 300 g': null, 'Vidro 500 g': null }
+    }
+  };
+  function resumoPrecos(){
+    const linhas=[];
+    Object.entries(catalogo.produtos).forEach(([nome, embalagens])=>{
+      Object.entries(embalagens).forEach(([formato, preco])=>{
+        if(preco !== null && preco !== '') linhas.push(`${nome} — ${formato}: R$ ${Number(preco).toFixed(2).replace('.', ',')}`);
+      });
+    });
+    return linhas.length ? linhas.join('\n') : 'Os preços de cada versão e embalagem ainda estão sendo definidos. Para consultar os valores atualizados, fale com nossa equipe pelo WhatsApp.';
+  }
+  function openChat(){panel.classList.add('ds-open');launcher.setAttribute('aria-expanded','true');input.focus()}
+  function closeChat(){panel.classList.remove('ds-open');launcher.setAttribute('aria-expanded','false');launcher.focus()}
+  function addMessage(text,who){const el=document.createElement('div');el.className='ds-msg '+who;el.textContent=text;messages.appendChild(el);messages.scrollTop=messages.scrollHeight}
+  function answer(topic){
+    const replies={
+      produtos:`Nossa linha tem três opções:
+
+🍌 Prata Fit: banana prata orgânica, sem açúcar, mel ou rapadura adicionados.
+
+🍯 Prata Mel: banana prata orgânica com 2% de mel orgânico.
+
+🌿 Prata Rapa: banana prata orgânica com 2% de rapadura orgânica e um toque de canela.
+
+Todas as versões são produzidas sem conservantes adicionados.`,
+      nutricao:`Temos estimativas nutricionais preliminares por 100 g: Prata Fit 118 kcal; Prata Mel 121 kcal; Prata Rapa 122 kcal. Os valores são estimativas para planejamento e ainda precisam de validação profissional antes de serem usados como rotulagem definitiva. Posso ajudar com alguma versão específica?`,
+      ingredientes:`A base dos três produtos é banana prata orgânica. O Prata Fit não recebe ingredientes adoçantes adicionados. O Prata Mel leva 2% de mel orgânico. O Prata Rapa leva 2% de rapadura orgânica e uma pitada de canela. Não adicionamos conservantes.`,
+      embalagens:`Temos quatro opções de apresentação:
+
+📦 Pote plástico PP5 de 150 g
+📦 Pote plástico PP5 de 300 g
+🍯 Pote de vidro de 300 g
+🍯 Pote de vidro de 500 g
+
+Cada versão (Prata Fit, Prata Mel e Prata Rapa) terá seu próprio preço, conforme a embalagem escolhida.`,
+      pedido:`Será um prazer ajudar!
+
+${resumoPrecos()}
+
+Nossa equipe também pode confirmar disponibilidade, entrega e formas de pagamento. Toque em “Abrir WhatsApp” abaixo.`,
+      humano:`Claro! Você pode continuar o atendimento diretamente com nossa equipe pelo WhatsApp. Toque em “Abrir WhatsApp” abaixo.`
+    };
+    addMessage(replies[topic]||'Posso ajudar com informações sobre produtos, ingredientes, nutrição ou pedidos. Escolha uma opção ou escreva sua dúvida.', 'bot');
+    if(topic==='pedido'||topic==='humano') addWhatsAppButton();
+  }
+  function addWhatsAppButton(){const wrap=document.createElement('div');wrap.className='ds-chat-options';const a=document.createElement('a');a.href=whatsapp+encodeURIComponent('Olá! Vim pelo site da Doce da Serra e gostaria de informações.');a.target='_blank';a.rel='noopener noreferrer';a.textContent='Abrir WhatsApp';a.style.cssText='display:inline-block;background:#244d35;color:#fff;text-decoration:none;border-radius:18px;padding:9px 13px;font-size:12px;font-weight:bold';wrap.appendChild(a);messages.appendChild(wrap);messages.scrollTop=messages.scrollHeight}
+  function normalize(text){return text.toLocaleLowerCase('pt-BR').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').replace(/\s+/g,' ').trim()}
+  function process(text){const q=normalize(text);let topic='';
+    // Prioriza a intenção da pergunta para evitar que o nome de um produto
+    // esconda uma dúvida sobre nutrição, ingredientes ou compra.
+    if(/caloria|calor|nutri|carboidrato|proteina|fibra|sodio|tabela nutricional|informacao nutricional/.test(q)) topic='nutricao';
+    else if(/ingrediente|composicao|feito de|leva o que|banana|acucar|conservante|rapadura|canela|mel organico/.test(q)) topic='ingredientes';
+    else if(/embal|pote|150 ?g|300 ?g|500 ?g|tamanho/.test(q)) topic='embalagens';
+    else if(/compr|pedido|preco|valor|quanto custa|entrega|frete|pagamento|pix|cartao|disponivel|onde encontrar|onde vende|encomenda/.test(q)) topic='pedido';
+    else if(/humano|pessoa|atendente|whatsapp|falar com| falar/.test(q)) topic='humano';
+    else if(/fit|mel|rapa|produto|sabor|linha|opcao|quais doces|quais produtos/.test(q)) topic='produtos';
+    addMessage(text,'user');
+    if(topic){answer(topic);return;}
+    addMessage('Obrigado pela pergunta! Ainda estou aprendendo a responder esse assunto. Posso explicar nossos produtos, ingredientes e informações nutricionais. Para uma orientação sobre preço, disponibilidade, entrega ou outra dúvida específica, posso encaminhar você à nossa equipe.', 'bot');
+    addWhatsAppButton();
+  }
+  launcher.addEventListener('click',()=>panel.classList.contains('ds-open')?closeChat():openChat());
+  close.addEventListener('click',closeChat);
+  options.addEventListener('click',e=>{const b=e.target.closest('button[data-topic]');if(b)answer(b.dataset.topic)});
+  form.addEventListener('submit',e=>{e.preventDefault();const value=input.value.trim();if(!value)return;input.value='';process(value)});
+})();
+</script>
+
+</body>
+</html>
